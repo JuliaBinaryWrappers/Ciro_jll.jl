@@ -1,0 +1,16 @@
+version = "1.0.0+0"
+name = "Ciro_jll"
+uuid = "8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb"
+
+[deps]
+Liburing_jll = "6524598b-69a8-53ae-b017-622bece5ca95"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.10"
+JLLWrappers = "1.7.0"
+Liburing_jll = "2.8"
+Artifacts = "< 0.0.1, 1"

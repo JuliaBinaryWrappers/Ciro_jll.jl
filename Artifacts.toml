@@ -1,0 +1,112 @@
+[[Ciro]]
+arch = "aarch64"
+git-tree-sha1 = "34d677137db0e54d67841ad5e9068a037f31e864"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "b37eaf155f27dfdd4c1f426701a5d9cbb36c28f821b5b8c121d14127f7b33a07"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.aarch64-linux-gnu.tar.gz"
+[[Ciro]]
+arch = "aarch64"
+git-tree-sha1 = "6d70074b1fe7d5ba83aff50192767e44ecd72af5"
+libc = "musl"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "7f4e15bb562f92de87818f10930197ebd68f898bb8f3c31e123517eca9eb621d"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.aarch64-linux-musl.tar.gz"
+[[Ciro]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9b75a672090a8352dbf2d7b9ee84869961e43de8"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "b8ddb05c23ec470e88e5d56eb337a9ada9340f3e1b3148ae9fcde1d67fedc671"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv6l-linux-gnueabihf.tar.gz"
+[[Ciro]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "5804100b195dba161e7ad6e682e10688c0b4b216"
+libc = "musl"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "e0ff6da9a09c967ef7f53ae532ccef6de3108297419ab863ce7176c2f52277b3"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv6l-linux-musleabihf.tar.gz"
+[[Ciro]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "9ce5abb7bf283c380d9c7ea1c4334a2d53a94bdd"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "9f0b722c6ab8aaa9758174699087103e75cbe8718908418202a2c2cd3ba40d3b"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv7l-linux-gnueabihf.tar.gz"
+[[Ciro]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "be15153971cf50d586e212c306876705ea93bd52"
+libc = "musl"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "314ffcf5ec0f77cfe8d1db5a3a64e930ca689081cd6c0966fd82240d94d4bcd9"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.armv7l-linux-musleabihf.tar.gz"
+[[Ciro]]
+arch = "i686"
+git-tree-sha1 = "fa1a6d8ac2fca17e19e73cf7f2bcf27c3e430bae"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "5e107abb411e22a01c45ca29cf0fb84e9b1e2fc34d1bdb3711b651d524bc8a8f"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.i686-linux-gnu.tar.gz"
+[[Ciro]]
+arch = "i686"
+git-tree-sha1 = "17075decb42b447c3615c4cd0c1f894ff1899af1"
+libc = "musl"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "2377385348e901bd3c4a4f5a3646e4e73ab815615fa63f00b4f711942bbfa738"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.i686-linux-musl.tar.gz"
+[[Ciro]]
+arch = "powerpc64le"
+git-tree-sha1 = "9a6b798a5b9af6541470eac1385781f866693e33"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "78c593f5cf55f2dadd65327e74240515dc51c08b1f20f50c94fd063fb9bae33a"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.powerpc64le-linux-gnu.tar.gz"
+[[Ciro]]
+arch = "riscv64"
+git-tree-sha1 = "76082b98d375a568c3b062fe6192826596078a37"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "7ec002964ef6b71e1e50fbe1d1b97ec841b4a4fb0cd3a048bbfda52b4c4248e8"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.riscv64-linux-gnu.tar.gz"
+[[Ciro]]
+arch = "x86_64"
+git-tree-sha1 = "27b98537e5820f5c9f01594c44d30548827f56fe"
+libc = "glibc"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "c4b5605d365f2624b767dfd96491c7c6e6f2ce70a66e4df4373dd6490dc128b8"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.x86_64-linux-gnu.tar.gz"
+[[Ciro]]
+arch = "x86_64"
+git-tree-sha1 = "da2d430395138a9adb9de7f8e6ac65b8a756eea7"
+libc = "musl"
+os = "linux"
+
+    [[Ciro.download]]
+    sha256 = "196d5c8a1c29389d18b3032f498bf47a6e5d62b392236aa44288b22f25bef000"
+    url = "https://github.com/JuliaBinaryWrappers/Ciro_jll.jl/releases/download/Ciro-v1.0.0+0/Ciro.v1.0.0.x86_64-linux-musl.tar.gz"
